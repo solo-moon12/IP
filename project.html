@@ -1,75 +1,103 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Projects & Achievements</title>
+    <link rel="stylesheet" href="css/new.css">
 </head>
 <body>
-    <h1>My Projects & Achievements</h1>
-    <p>A record of what I create, practise, and accomplish.</p>
-    <a href="first.html">Home</a> | 
-    <a href="second.html">About Me</a> | 
-    <a href="third.html">Skills & Education</a> |  
-    <a href="project.html">Projects and Achievements</a> | 
-    <a href="Interest.html">My Media Interest</a> | 
-    <a href="Contact.html">Contact</a> 
-    <br>
 
-    <h2>Featured Projects</h2>
-    <h4>Project 1: My First Android App</h4>
-    <img src="android.jpg" width="100" height=""> <br>
-    My first attempt at building an android app
-    <p>This project helped me understand how HTML structures headings, paragraphs, links, and images.</p>
-    <p><b>What I learned</b></p>
-    <ul>
-        <li>Creating a basic HTML document</li>
-        <li>Using headings and paragraphs</li>
-        <li>Adding links and images</li>
-    </ul>
+    <header class="header">
+        <p class="logo">SM.</p>
+        <nav class="navigation">
+            <a href="first.html">Home</a>
+            <a href="second.html">About Me</a>
+            <a href="third.html">Skills & Education</a>
+            <a href="project.html">Projects & Achievements</a>
+            <a href="Interest.html">My Media & Interests</a>
+            <a href="Contact.html">Contact Me</a>
+        </nav>
+    </header>
 
-     <hr>
+    <main>
+        <h1 class="page-title">My Projects & Achievements</h1>
+        <p class="page-intro">A record of what I create, practise, and accomplish.</p>
 
-    <h4>Project 2: Personal Website</h4>
-    <img src="web.png" width="400">
-    <p>A website documenting my learning and development.</p>
+        <section class="content-section">
+            <h2>Featured Projects</h2>
 
-    <p>This website brings together my background, skills, projects, interests, and contact information.</p>
+            <div class="project-card">
+                <h3>Project 1: My First Android App</h3>
+                <img src="android.jpg" alt="My first Android app" class="project-image">
+                <p>My first attempt at building an Android app.</p>
+                <p>This project helped me understand how HTML structures headings, paragraphs, links, and images.</p>
 
-    <h2>Website sections</h2>
-    <ol>
-        <li>Personal information
+                <h3>What I Learned</h3>
+                <ul>
+                    <li>Creating a basic HTML document</li>
+                    <li>Using headings and paragraphs</li>
+                    <li>Adding links and images</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 2: Personal Website</h3>
+                <img src="web.png" alt="Personal website" class="project-image">
+                <p>A website documenting my learning and development.</p>
+                <p>This website brings together my background, skills, projects, interests, and contact information.</p>
+
+                <h3>Website Sections</h3>
+                <ol>
+                    <li>Personal information
+                        <ul>
+                            <li>Biography</li>
+                            <li>Education</li>
+                        </ul>
+                    </li>
+                    <li>My work
+                        <ul>
+                            <li>Projects</li>
+                            <li>Achievements</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Achievements</h2>
+
             <ul>
-                <li>Biography</li>
-                <li>Education</li>
+                <li><b>Learning achievement:</b> Completed my first HTML page.</li>
+                <li><b>Academic achievement:</b> Add a real academic achievement here.</li>
+                <li><b>Personal achievement:</b> Add an achievement you are proud of.</li>
             </ul>
-        </li>
-        <li>My work
-            <ul>
-                <li>Projects</li>
-                <li>Achievements</li>
-            </ul>
-        </li>
-    </ol>
+        </section>
 
-    <h2>Achievements</h2>
-    <ul>
-        <li><b>Learning achievement:</b> Completed my first HTML page.</li>
-        <li><b>Academic achievement:</b> Add a real academic achievement here.</li>
-        <li><b>Personal achievement:</b> Add an achievement you are proud of.</li>
-    </ul>
-    <h2>Project Files</h2>
-    <p>Visitors can use the link below to download a sample project document.</p>
-    <a href="0_Chapter 1.pdf" download>Download Project Sample</a>
-    <h2>My Next Goals</h2>
-    <p>My future projects will help me develop these abilities:</p>
-    <ul>
-        <li>Build a complete website with several connected pages.</li>
-        <li>Learn CSS to improve the appearance of my website.</li>
-        <li>Learn JavaScript to make my website interactive.</li>
-    </ul> 
-    &copy; 2026 Bereket B Mekonen. Personal website.
-    <p>Every project is an opportunity to learn something new.</p>
+        <section class="content-section">
+            <h2>Project Files</h2>
+            <p>Visitors can use the link below to download a sample project document.</p>
+            <a href="0_Chapter 1.pdf" download>Download Project Sample</a>
+        </section>
+
+        <section class="content-section">
+            <h2>My Next Goals</h2>
+            <p>My future projects will help me develop these abilities:</p>
+            <ul>
+                <li>Build a complete website with several connected pages.</li>
+                <li>Learn CSS to improve the appearance of my website.</li>
+                <li>Learn JavaScript to make my website interactive.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Solomon Mehabew. Personal website.</p>
+        <p>Every project is an opportunity to learn something new.</p>
+        <a href="Contact.html">Contact Me</a>
+    </footer>
 
 </body>
 </html>

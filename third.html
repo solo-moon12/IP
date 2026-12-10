@@ -1,91 +1,133 @@
+
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills and Education</title>
+    <link rel="stylesheet" href="css/new.css">
+</head>
+<body>
 
-        </title>
-    </head>
-    <body>
-        <h1>My Skills & Education</h1>
-        <p>what I have learned and what I am learning next.</p>
-        <p><a href="first.html">Home</a> | <a href="second.html">About Me</a> | <a href="third.html">Skills & Education</a> | <a href="project.html">Projects & Achievements</a> | <a href="Interest.html">My Media & Interests</a> | <a href="Contact.html">Contact Me</a></p>
-        <h2>My Education</h2>
-       
-        <table border="1">
-            <caption>My Educational Background</caption>
-            <tr>
-                <th>Period</th>
-                <th>Institution</th>
-                <th>Qualification</th>
-            </tr>
-            <tr>
-                <td>2023-Present</td>
-                <td>Example University</td>
-                <td>Undergraduate Student</td>
-            </tr>
-            <tr>
-                <td>2019-2022</td>
-                <td>Example Secondary School</td>
-                <td>Secondary Education</td>
-            </tr>
-        </table>
-        <p>Note: Replace the example information with your own educational background.</p>
-        <table border="1">
-            <caption>Skills I Am Developing</caption>
-            <tr>
-                <th>Skills</th>
-                <th>Current Level</th>
-                <th>Learning Status</th>
-            </tr>
-            <tr>
-                <td>HTML</td>
-                <td>Beginner</td>
-                <td>Learning</td>
-            </tr>
-            <tr>
-                <td>Computer Skills</td>
-                <td>Intermediate</td>
-                <td>Practising </td>
-            </tr>
-            <tr>
-                <td>Communication</td>
-                <td>Intermediate</td>
-                <td>Imporving </td>
-            </tr>
-        </table>
-        <h2>My Learning Progress</h2>
-        <p>HTML learning progress:</p>
-        <progress value="60" max="100"></progress>
-        60%
+    <header class="header">
+        <p class="logo">SM.</p>
+        <nav class="navigation">
+            <a href="first.html">Home</a>
+            <a href="second.html">About Me</a>
+            <a href="third.html">Skills & Education</a>
+            <a href="project.html">Projects & Achievements</a>
+            <a href="Interest.html">My Media & Interests</a>
+            <a href="Contact.html">Contact Me</a>
+        </nav>
+    </header>
 
-        <p>Confidence in computer skills.</p>
-        <progress value="60" max="100"></progress>
-        7 out of 10
+    <main>
+        <h1 class="page-title">My Skills & Education</h1>
+        <p class="page-intro">What I have learned and what I am learning next.</p>
 
-        <p>These values are examples. Update them to represent your actual progress and self-assessment.</p>
-        <h2>What I Am Learning</h2>
-        <dl>
-            <dt><b>HTML</b></dt><dd>The markup language I use to structure web pages</dd>
-            <dt><b>Problem Solving</b></dt><dd>The ability to analyze problems and develop solutions.</dd>
-            <dt><b>Communication</b></dt><dd>The ability to express ideas clearly and understand others.</dd>
-        </dl>
-        <h2>My Learning Plan</h2>
-        <ul>
-            <li>What am I learning this month?</li>
-            <li>What do I want to learn next?</li>
-            <li>How will I improve my skills?</li>
+        <section class="content-section">
+            <h2>My Education</h2>
 
-        </ul>
-        <ul>
-        <h2>Useful Learning Resources</h2>
-        <li>MDN HTML Documentation</li>
-        <li>W3Schools HTML Tutorial</li>
-        </ul>
+            <table>
+                <caption>My Educational Background</caption>
+                <tr>
+                    <th>Period</th>
+                    <th>Institution</th>
+                    <th>Qualification</th>
+                </tr>
+                <tr>
+                    <td>2023-Present</td>
+                    <td>Example University</td>
+                    <td>Undergraduate Student</td>
+                </tr>
+                <tr>
+                    <td>2019-2022</td>
+                    <td>Example Secondary School</td>
+                    <td>Secondary Education</td>
+                </tr>
+            </table>
+
+            <p>Note: Replace the example information with your own educational background.</p>
+        </section>
+
+        <section class="content-section">
+            <h2>Skills I Am Developing</h2>
+
+            <table>
+                <caption>My Current Skills</caption>
+                <tr>
+                    <th>Skills</th>
+                    <th>Current Level</th>
+                    <th>Learning Status</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Beginner</td>
+                    <td>Learning</td>
+                </tr>
+                <tr>
+                    <td>Computer Skills</td>
+                    <td>Intermediate</td>
+                    <td>Practising</td>
+                </tr>
+                <tr>
+                    <td>Communication</td>
+                    <td>Intermediate</td>
+                    <td>Improving</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="content-section">
+            <h2>My Learning Progress</h2>
+
+            <p>HTML learning progress:</p>
+            <progress value="60" max="100"></progress> 60%
+
+            <p>Confidence in computer skills:</p>
+            <progress value="70" max="100"></progress> 7 out of 10
+
+            <p>These values are examples. Update them to represent your actual progress and self-assessment.</p>
+        </section>
+
+        <section class="content-section">
+            <h2>What I Am Learning</h2>
+
+            <dl>
+                <dt>HTML</dt>
+                <dd>The markup language I use to structure web pages.</dd>
+
+                <dt>Problem Solving</dt>
+                <dd>The ability to analyze problems and develop solutions.</dd>
+
+                <dt>Communication</dt>
+                <dd>The ability to express ideas clearly and understand others.</dd>
+            </dl>
+        </section>
+
+        <section class="content-section">
+            <h2>My Learning Plan</h2>
+            <ul>
+                <li>What am I learning this month?</li>
+                <li>What do I want to learn next?</li>
+                <li>How will I improve my skills?</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2>Useful Learning Resources</h2>
+            <ul>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN HTML Documentation</a></li>
+                <li><a href="https://www.w3schools.com/html/">W3Schools HTML Tutorial</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
         <p>&copy; 2026 Solomon Mehabew. Personal website.</p>
         <a href="first.html">Return to Home</a>
         <a href="Contact.html">Contact Me</a>
+    </footer>
 
-
-
-    </body>
+</body>
 </html>

@@ -1,173 +1,135 @@
+
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="css/new.css">
+</head>
+<body>
 
-        </title>
-    </head>
-    <body>
-        <h1>Contact Me</h1>
-        <p>I welcome questions, ideas, feedback, and opportunities to connect.</p>
-        <p><a href="first.html">Home</a> | <a href="second.html">About Me</a> | <a href="third.html">Skills & Education</a> | <a href="project.html">Projects & Achievements</a> | <a href="Interest.html">My Media & Interests</a> | <a href="Contact.html">Contact Me</a></p>
-        <h2>Contact Information</h2>
-        <p><i>Email: <a href="">solomonwubb@gmail.com</a><br>Website: My Personal Website</i></p>
-        
-        <hr>
-        <h2>Send Me a Message</h2>
-        <form action="#" method="post">
+    <header class="header">
+        <p class="logo">SM.</p>
+        <nav class="navigation">
+            <a href="first.html">Home</a>
+            <a href="second.html">About Me</a>
+            <a href="third.html">Skills & Education</a>
+            <a href="project.html">Projects & Achievements</a>
+            <a href="Interest.html">My Media & Interests</a>
+            <a href="Contact.html">Contact Me</a>
+        </nav>
+    </header>
 
-        <fieldset>
-            <legend>Personal Information</legend>
+    <main>
+        <h1 class="page-title">Contact Me</h1>
+        <p class="page-intro">I welcome questions, ideas, feedback, and opportunities to connect.</p>
 
-            <p>
-                <label for="fullname">Full Name:</label>
-                <br>
-                <input
-                    type="text"
-                    id="fullname"
-                    name="fullname"
-                    placeholder="Enter your full name"
-                    size="30"
-                    required
-                >
-            </p>
+        <section class="content-section">
+            <h2>Contact Information</h2>
+            <p>Email: <a href="mailto:solomonwubb@gmail.com">solomonwubb@gmail.com</a></p>
+            <p>Website: My Personal Website</p>
+        </section>
 
-            <p>
-                <label for="email">Email Address:</label>
-                <br>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="solomon@example.com"
-                    size="30"
-                    required
-                >
-            </p>
+        <section class="content-section">
+            <h2>Send Me a Message</h2>
 
-            <p>
-                <label for="phone">Phone Number:</label>
-                <br>
-                <input
-                    type="tel"
-                    id="phone"
-                    name="phone"
-                    placeholder="+251 9XX XXX XXX"
-                    size="30"
-                >
-            </p>
+            <form action="#" method="post" class="contact-form">
 
-            <p>
-                <label for="website">Your Website:</label>
-                <br>
-                <input
-                    type="url"
-                    id="website"
-                    name="website"
-                    placeholder="https://example.com"
-                    size="30"
-                >
-            </p>
+                <fieldset>
+                    <legend>Personal Information</legend>
 
-        </fieldset>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname"
+                           placeholder="Enter your full name" required>
 
-        <fieldset>
-            <legend>Message Details</legend>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="solomon@example.com" required>
 
-            <p>
-                <label for="subject">Subject:</label>
-                <br>
-                <select id="subject" name="subject" required>
-                    <option value="">--Select a subject--</option>
-                    <option value="general">General Inquiry</option>
-                    <option value="support">Technical Support</option>
-                    <option value="business">Business Proposal</option>
-                    <option value="feedback">Feedback</option>
-                    <option value="other">Other</option>
-                </select>
-            </p>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="+251 9XX XXX XXX">
 
-            <p>
-                <label>How did you find my website?</label>
-                <br>
+                    <label for="website">Your Website:</label>
+                    <input type="url" id="website" name="website"
+                           placeholder="https://example.com">
+                </fieldset>
 
-                <input type="radio" id="search" name="source" value="search">
-                <label for="search">Search Engine</label>
-                <br>
+                <fieldset>
+                    <legend>Message Details</legend>
 
-                <input type="radio" id="social" name="source" value="social">
-                <label for="social">Social Media</label>
-                <br>
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">--Select a subject--</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="support">Technical Support</option>
+                        <option value="business">Business Proposal</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="other">Other</option>
+                    </select>
 
-                <input type="radio" id="friend" name="source" value="friend">
-                <label for="friend">Friend or Colleague</label>
-                <br>
+                    <p>How did you find my website?</p>
 
-                <input type="radio" id="other" name="source" value="other">
-                <label for="other">Other</label>
-            </p>
+                    <input type="radio" id="search" name="source" value="search">
+                    <label for="search">Search Engine</label><br>
 
-            <p>
-                <label for="message">Your Message here...</label>
-                <br>
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="6"
-                    cols="40"
-                    placeholder="Write your message here..."
-                    required
-                ></textarea>
-            </p>
+                    <input type="radio" id="social" name="source" value="social">
+                    <label for="social">Social Media</label><br>
 
-        </fieldset>
+                    <input type="radio" id="friend" name="source" value="friend">
+                    <label for="friend">Friend or Colleague</label><br>
 
-    <fieldset>
-        <legend>Optional Information</legend>
-         <p>
-            <label for="contact-date">Preferred Contact Date:</label><br>
-            <input type="date" id="contact-date" name="contact-date">
-        </p>
+                    <input type="radio" id="other" name="source" value="other">
+                    <label for="other">Other</label>
 
-        <p>
-            <label for="fav-color">Choose a Favourite Color:</label><br>
-            <input type="color" id="fav-color" name="fav-color" value="#000000">
-        </p>
+                    <br><br>
 
-        <p>
-            <label for="rating">Rate My Website (1–10):</label><br>
-            <input type="range" id="rating" name="rating" min="1" max="10">
-        </p>
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" rows="6"
+                              placeholder="Write your message here..." required></textarea>
+                </fieldset>
 
-        <p>
-            <label>
-                <input type="checkbox" name="reply-request"> I would like a reply to my message.
-            </label>
-        </p>
-    </fieldset>
+                <fieldset>
+                    <legend>Optional Information</legend>
 
-    <br>
+                    <label for="contact-date">Preferred Contact Date:</label>
+                    <input type="date" id="contact-date" name="contact-date">
 
-    <input type="submit" value="Submit Message">
-    <input type="reset" value="Clear Form">
-</form>
+                    <label for="fav-color">Choose a Favourite Color:</label>
+                    <input type="color" id="fav-color" name="fav-color" value="#000000">
 
-<h2>Other Ways to Connect</h2>
-<p>You can also connect with me through professional networks or other platforms.</p>
+                    <label for="rating">Rate My Website (1-10):</label>
+                    <input type="range" id="rating" name="rating" min="1" max="10">
 
-<ul>
-    <li><a href="">LinkedIn</a></li>
-    <li><a href="https://github.com/solo-moon12">GitHub</a></li>
-</ul>
+                    <p>
+                        <input type="checkbox" name="reply-request">
+                        I would like a reply to my message.
+                    </p>
+                </fieldset>
 
-<p> &copy; 2026 Solomon Mehabew. Personal website.</p>
-<p>Thank you for visiting my website.</p>
+                <input type="submit" value="Submit Message" class="form-button">
+                <input type="reset" value="Clear Form" class="form-button">
 
-<p><a href="first.html">Return to Home</a></p>
+            </form>
+        </section>
 
-    </fieldset>
-       
-       </form>
+        <section class="content-section">
+            <h2>Other Ways to Connect</h2>
+            <p>You can also connect with me through professional networks or other platforms.</p>
 
-    </body>
+            <ul>
+                <li><a href="">LinkedIn</a></li>
+                <li><a href="https://github.com/solo-moon12">GitHub</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Solomon Mehabew. Personal website.</p>
+        <p>Thank you for visiting my website.</p>
+        <a href="first.html">Return to Home</a>
+    </footer>
+
+</body>
 </html>
